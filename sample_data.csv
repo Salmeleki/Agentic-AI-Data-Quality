@@ -1,0 +1,7 @@
+id,role,email,department,reference_department,updated
+S001,student,s1@example.org,IT,IT,2026-10-01
+E001,employee,e1@example.org,HR,HR,2026-09-01
+F001,faculty,f1@example.org,CS,CS,2026-08-01
+S002,student,,IT,IT,2026-10-01
+S002,student,bad,IT,CS,2024-01-01
+X003,student,s3@example.org,CS,CS,2026-10-01

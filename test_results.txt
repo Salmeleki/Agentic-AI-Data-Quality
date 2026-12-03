@@ -1,0 +1,10 @@
+test_attack (test_project.Tests.test_attack) ... ok
+test_failure (test_project.Tests.test_failure) ... ok
+test_invalid (test_project.Tests.test_invalid) ... ok
+test_normal (test_project.Tests.test_normal) ... ok
+test_retry (test_project.Tests.test_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.024s
+
+OK

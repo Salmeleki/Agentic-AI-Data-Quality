@@ -1,0 +1,8 @@
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+user_uploads/
+live_outputs/
+outputs/
+*.zip
